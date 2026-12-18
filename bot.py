@@ -26,7 +26,7 @@ from aiogram.client.default import DefaultBotProperties
 # These are used directly. If a BOT_TOKEN / ADMIN_ID Environment Variable is
 # also set on Railway from an older setup, it is ignored — whatever is
 # written here always wins, so editing this file is always enough.
-DEFAULT_BOT_TOKEN = "9126112944:AAFYVivNgOOdVbkF8OPX9K9HdKy6aCkMUbo"
+DEFAULT_BOT_TOKEN = "9264089472:AAHJ5oC5SBm_0DdzpzmpWxHssA0YnDYET78"
 DEFAULT_ADMIN_ID = 7907603451
 
 BOT_TOKEN = (DEFAULT_BOT_TOKEN or os.getenv("BOT_TOKEN", "")).strip()
